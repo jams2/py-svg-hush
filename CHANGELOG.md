@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- Raised minimum Python version to 3.14 (dropped 3.10–3.13, and PyPy, which has no 3.14 release)
+
 ## [0.3.0] - 2026-02-13
 
 ### Changed
