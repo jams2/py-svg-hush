@@ -15,6 +15,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Raised minimum Python version to 3.14 (dropped 3.10–3.13, and PyPy, which has no 3.14 release)
 - Upgraded `pyo3` → 0.30.1, which supports Python 3.15 (0.28.0 carried RUSTSEC-2026-0013, -0176 and -0177)
+- Upgraded `maturin` → 1.16.0
 
 ## [0.3.0] - 2026-02-13
 
