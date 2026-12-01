@@ -22,7 +22,7 @@ changelog = "https://github.com/jams2/py-svg-hush/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 dev = [
-    "maturin==1.11.5",
+    "maturin==1.16.0",
     "ruff==0.11.0",
     "pytest==8.3.3",
     "pip>=24.2",		# maturin needs this for dev builds.
