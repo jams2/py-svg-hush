@@ -57,3 +57,7 @@ minversion = 7.0
 [build-system]
 requires = ["maturin>=1.0,<2.0"]
 build-backend = "maturin"
+
+# Read by `maturin generate-ci` (see scripts/regenerate_ci.py and docs/ci-patch.md).
+[tool.maturin.generate-ci.github]
+pytest = true
