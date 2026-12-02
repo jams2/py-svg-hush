@@ -192,7 +192,7 @@ dependencies = [
 
 [[package]]
 name = "py_svg_hush"
-version = "0.3.0"
+version = "0.4.0"
 dependencies = [
  "data-url",
  "pyo3",
